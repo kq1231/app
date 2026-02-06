@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Piano Tiles</string>
+    <string name="title_activity_main">Piano Tiles</string>
+    <string name="package_name">com.pianotiles.app</string>
+    <string name="custom_url_scheme">com.pianotiles.app</string>
+</resources>
